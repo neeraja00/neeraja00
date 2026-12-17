@@ -35,13 +35,13 @@ Here are some ideas to get you started:
 
 <!-- Social & Quick Action Badges -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/neeraja007" target="_blank">
+  <a href="https://www.linkedin.com/in/neeraja05/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/neeraja00?tab=repositories" target="_blank">
     <img src="https://img.shields.io/badge/Projects-22%20Repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
   </a>
-  <a href="mailto:your.email@example.com">
+  <a href="mailto:neerajareddy0710@gmail.com">
     <img src="https://img.shields.io/badge/Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <img src="https://komarev.com/ghpvc/?username=neeraja00&label=Profile%20Views&color=0EA5E9&style=for-the-badge" alt="Profile Views"/>
@@ -102,7 +102,6 @@ I'm a **Full-Stack Developer & AI Builder** passionate about crafting practical,
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-*(Tip: Add or remove any tools you're familiar with—like Docker, Firebase, Vercel, Next.js, or FastAPI!)*
 
 ---
 
