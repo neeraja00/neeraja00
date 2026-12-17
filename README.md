@@ -1,21 +1,3 @@
-## Hi there 👋
-
-<!--
-**neeraja00/neeraja00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-
 <!-- =========================================================
      neeraja00 — GitHub Profile Dashboard README
      Copy and paste this into github.com/neeraja00/neeraja00/README.md
@@ -23,8 +5,9 @@ Here are some ideas to get you started:
 
 <div align="center">
 
-<!-- Animated Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=200&section=header&text=Hi%20there%2C%20I'm%20Neeraja%20%F0%9F%91%8B&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20RAG%20Builder%20%7C%20Problem%20Solver&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Header Banner"/>
+<!-- Clean Hero Header (100% reliable, no external banner dependency) -->
+<h1>Hi there, I'm Neeraja 👋</h1>
+<p><strong>Full-Stack Developer &nbsp;|&nbsp; AI &amp; RAG Builder &nbsp;|&nbsp; Problem Solver</strong></p>
 
 <!-- Dynamic Typing Subtitle -->
 <a href="https://github.com/neeraja00">
@@ -81,9 +64,10 @@ I'm a **Full-Stack Developer & AI Builder** passionate about crafting practical,
 ![Laravel Blade](https://img.shields.io/badge/Blade-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 
 ### ⚙️ Back-End Frameworks & APIs
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
@@ -102,6 +86,7 @@ I'm a **Full-Stack Developer & AI Builder** passionate about crafting practical,
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
+*(Tip: Add or remove any tools you're familiar with—like Docker, Firebase, Vercel, Next.js, or FastAPI!)*
 
 ---
 
@@ -155,15 +140,14 @@ I'm a **Full-Stack Developer & AI Builder** passionate about crafting practical,
 
 <br/>
 
-<!-- Contribution Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=neeraja00&bg_color=0D1117&color=38BDF8&line=0EA5E9&point=F8FAFC&area=true&hide_border=true&custom_title=Contribution%20Activity%20Dashboard" width="100%" alt="Contribution Activity Graph"/>
+<!-- Contribution Activity Dashboard -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=neeraja00&theme=tokyonight" width="100%" alt="Contribution Activity Dashboard"/>
 
 </div>
 
 ---
 
-<!-- Footer Wave -->
+<!-- Clean Footer -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:1E293B,100:0F172A&height=100&section=footer" width="100%" alt="Footer Wave"/>
   <sub>✨ Crafted as a clean developer dashboard • Open to collaborating on Full-Stack & AI projects!</sub>
 </div>
